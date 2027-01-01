@@ -9,6 +9,6 @@ export const SITE_TITLE = "みらい議会＠上牧町";
 export const HERO_IMAGE_PATH = "/images/hero-kanmaki.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
-  "乙川とあま城、桜を望む上牧町らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-25";
-export const NEXT_UPDATE = "2027-01-01";
+  "上牧町らしい風景のイラスト";
+export const LAST_UPDATED = "2027-01-01";
+export const NEXT_UPDATE = "2027-01-08";
